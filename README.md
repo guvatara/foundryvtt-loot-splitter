@@ -4,6 +4,11 @@
 
 A [Foundry VTT](https://foundryvtt.com) module: the GM drags items into the module window, enters a gold amount, and the module splits the loot between player characters — evenly or by manual assignment — logging the result to chat.
 
+![Foundry v12–v14](https://img.shields.io/badge/foundry-v12%20%7C%20v14-orange)
+[![CI](https://github.com/guvatara/foundryvtt-loot-splitter/actions/workflows/ci.yml/badge.svg)](https://github.com/guvatara/foundryvtt-loot-splitter/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/guvatara/foundryvtt-loot-splitter)](https://github.com/guvatara/foundryvtt-loot-splitter/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 ## Возможности / Features
 
 - Окно делёжи открывается кнопкой (монетки) в панели инструментов сцены (только для GM) или чат-командой `/loot`.
